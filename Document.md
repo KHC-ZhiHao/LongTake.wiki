@@ -2,29 +2,21 @@
 
 [ModuleBase](#modulebase)
 
-[HelperModule](#remd-me-helpermodule)
+[HelperModule](#helpermodule)
 
-[Loader](#remd-me-loader)
+[Loader](#loader)
 
-[Easing](#remd-me-easing)
+[Easing](#easing)
 
-[Bitmap
-](#remd-me-bitmap
-)
+[Bitmap](#bitmap)
 
-[Container(width,height)
-](#remd-me-container(width,height)
-)
+[Container(width,height)](#container(width,height))
 
-[LongTake(canvasDom,width,height)
-](#remd-me-longtake(canvasdom,width,height)
-)
+[LongTake(canvasDom,width,height)](#longtake(canvasdom,width,height))
 
-[Animate(options)](#remd-me-animate(options))
+[Animate(options)](#animate(options))
 
-[Sprite(name)
-](#remd-me-sprite(name)
-)
+[Sprite(name)](#sprite(name))
 
 ## ModuleBase
 <span style='width:100%; display:inline-block;'>所有的模塊父類</span>
