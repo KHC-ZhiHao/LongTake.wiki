@@ -10,13 +10,13 @@
 
 [Bitmap](#bitmap)
 
-[Container(width,height)](#container(width,height))
+[Container(width,height)](#containerwidthheight)
 
-[LongTake(canvasDom,width,height)](#longtake(canvasdom,width,height))
+[LongTake(canvasDom,width,height)](#longtakecanvasdomwidthheight)
 
-[Animate(options)](#animate(options))
+[Animate(options)](#animateoptions)
 
-[Sprite(name)](#sprite(name))
+[Sprite(name)](#spritename)
 
 ## ModuleBase
 <span style='width:100%; display:inline-block;'>所有的模塊父類</span>
